@@ -1,0 +1,16 @@
+{
+  "name": "rabbit-landingpage",
+  "version": "1.0.0",
+  "description": "Rabbit Landing Page with Vercel Web Analytics",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["landing-page", "rabbit", "analytics"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
